@@ -1,0 +1,9 @@
+{
+  "name": "kesh-joja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kesh Joʻja buyurtma ilovasi",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

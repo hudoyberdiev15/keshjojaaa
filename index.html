@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Kesh Joʻja</title>
+<meta name="claude:search" content="Kesh Joʻja goʻsht mahsulotlari buyurtma ilovasi. Pastda besh boʻlim: asosiy, mahsulotlar, savat, buyurtmalar, sozlamalar. Sozlamalarda profil, yozuv oʻlchami, qorongʻu rejim va til tanlash bor: oʻzbek lotin, oʻzbek kirill, rus, ingliz. Yashil va sariq dizayn, joʻja logotipi. Aloqa boʻlimi va manzil xaritasi. Kirish ekrani: Google, Apple (iCloud), telefon raqam yoki email va parol. Kilogramm hisobidagi savat va yetkazish vaqti bilan buyurtma. Har bir mahsulot fotosurati va tavsifi bilan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Kesh Joʻja">
+<meta name="theme-color" content="#1B8A3A">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<header>
+ <div class="logo"><span id="hlogo"></span><b id="hname"></b></div>
+ <div class="hb"><button class="ib" id="inst" onclick="installApp()" hidden></button><button class="ib" id="b-s" onclick="goSearch()"></button><button class="ib" id="th" onclick="toggleTheme()"></button></div>
+</header>
+<section class="page on" id="p-home"></section>
+<section class="page" id="p-prod"><input id="q" type="search" oninput="drawProd()"><div id="plist" style="margin-top:14px"></div></section>
+<section class="page" id="p-cart"></section>
+<section class="page" id="p-ord"></section>
+<section class="page" id="p-set"></section>
+<nav id="nav"></nav>
+<div id="auth"></div>
+<div id="adm"></div>
+<div id="toast"><span id="tm"></span><button id="tb" onclick="hideToast();go('cart')"></button></div>
+<div class="sheet" id="sheet" onclick="if(event.target===this)closeSheet()"><div id="sbody"></div></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
